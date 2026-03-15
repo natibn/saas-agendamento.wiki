@@ -37,6 +37,20 @@ Objetivo:
 
 ---
 
+## Retro
+
+**Duração:** 60-90 min  
+**Frequência:** no final de cada sprint
+
+Objetivo:
+
+- observar o que deu certo na sprint
+- apontar os pontos negativos
+- levantar sugestões do time
+- expor ideias de melhoria para as próximas sprints
+
+---
+
 ## Alinhamento de Arquitetura
 
 **Duração:** 30–60 min  
