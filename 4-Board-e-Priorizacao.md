@@ -1,19 +1,18 @@
 # Board e Gestão de Demandas
 
-Usamos fluxo Kanban para organizar o trabalho.
+Usamos fluxo Kanban para organizar o trabalho. Nosso board pode ser acessado [aqui](https://github.com/users/natibn/projects/2).
 
 ---
 
 # Colunas
 
-1. Backlog
+1. To Do
 2. Priorizado (Ready)
-3. Em andamento (Doing)
-4. Em revisão (Code Review)
-5. Em teste (QA)
-6. Pronto para deploy
+3. Em andamento (In Progress)
+4. Em revisão (In Review)
+7. Pronto para deploy (Ready for Deploy)
 7. Done
-8. Bloqueado
+8. Bloqueado (Blocked)
 
 ---
 
