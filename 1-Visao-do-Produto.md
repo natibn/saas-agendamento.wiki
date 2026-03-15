@@ -96,6 +96,4 @@ O desenvolvimento da plataforma está estruturado em três grandes fases:
 3. **Escala**  
    Monetização da plataforma e expansão do negócio.
 
-Mais detalhes podem ser encontrados na página:
-
-➡ **Roadmap e Releases**
+Mais detalhes podem ser encontrados na página: [Roadmap e Releases](2-Roadmap-e-Releases)
