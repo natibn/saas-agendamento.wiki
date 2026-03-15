@@ -90,3 +90,33 @@ Qual métrica do produto pode melhorar.
 Mockups  
 ADRs  
 Documentação
+
+# Estratégia de Priorização
+
+Método usado: **RICE**
+
+RICE =
+
+Reach × Impact × Confidence ÷ Effort
+
+---
+
+## Regras
+
+Prioridade definida conforme fase do produto:
+
+- MVP
+- Crescimento
+- Escala
+
+---
+
+## Exceções
+
+Podem furar fila:
+
+- bugs críticos
+- segurança
+- compliance
+
+Sempre com justificativa documentada.
