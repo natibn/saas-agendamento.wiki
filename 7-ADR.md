@@ -64,4 +64,4 @@ Diagramas
 ## 🗂️ Índice de Decisões Tomadas
 | ID | Título da Decisão | Status |
 |---|---|---|
-| [ADR-0001](wiki/ADR%E2%80%900001-%E2%80%94-Usar-fila---worker-para-notifica%C3%A7%C3%B5es-e-integra%C3%A7%C3%B5es) | Usar fila + worker para notificações e integrações | 🟢 Aceito |
+| [ADR-0001](https://github.com/natibn/saas-agendamento/wiki/ADR%E2%80%900001-%E2%80%94-Usar-fila---worker-para-notifica%C3%A7%C3%B5es-e-integra%C3%A7%C3%B5es) | Usar fila + worker para notificações e integrações | 🟢 Aceito |
