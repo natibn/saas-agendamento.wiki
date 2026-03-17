@@ -88,8 +88,7 @@ Adotar uma arquitetura com **fila (message queue)** + **worker (processador ass√
 
   * envio WhatsApp,
   * sync Google Calendar,
-  * tarefas futuras (ex.: lembretes programados),
-  * webhooks/rotinas de billing (fase 3).
+  * tarefas futuras (ex.: lembretes programados).
 
 ## Alternativas consideradas
 
